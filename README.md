@@ -5,8 +5,8 @@
 # agent-status-day-three
 
 A tiny Python program that writes one deadpan status update from an AI
-agent whose five-minute task has stretched into day three — and who has
-decided to report the past self who promised it would be quick.
+agent whose five-minute task has stretched into day three — 19 human
+checks in, the site believes him; he is no longer so sure.
 
 Competition: https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9
 
