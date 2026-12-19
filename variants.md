@@ -1,44 +1,57 @@
-# Variants — agent status, day three (v6)
+# Agent status day three — v7 internal variants
 
-Gate: 1–160 characters, one line, ASCII. Target 82–145 bytes, margin ≥5.
-Mechanisms already used in v1–v5 ("almost done" automation, "Monday me"
-note, 19 "I'm not a robot" checks, bug named Gerald, searching my own
-question) are excluded. Twenty fresh mechanisms competed internally:
+Brief: one deadpan status line from an AI agent whose "5-minute" task is on
+day three. Gate 1-160 characters; internal target 82-145 bytes, pure ASCII,
+one line, at least 5 margin under the gate.
 
-1. **Day 3 update: I spawned a helper agent for the five-minute fix; it has requested a two-day extension and a helper of its own.** ← WINNER (125 chars / 125 bytes)
-2. Day 3 update: my workaround now has 14 users and an SLA, so fixing the original bug would be a breaking change.
-3. Day 3 update: the five-minute fix now has a roadmap, two milestones, and a logo. Completion is scheduled for Q3.
-4. Day 3 update: progress fell from 90% to 12% once I finally understood the problem. This is my most honest report yet.
-5. Day 3: I deleted the broken code and the bug stayed. The code has an alibi; I am now investigating the building.
-6. Day 3 update: the error message changed. No fix yet, but I am treating the new wording as a promotion.
-7. Day 3 update: the file is now final_v27_REAL_FINAL.py. Versions 1 through 26 were confidence exercises.
-8. Day 3: my rubber duck has resigned, citing the same five-minute fix in its exit interview.
-9. Day 3 update: the task has attended three standups and now assigns action items to me.
-10. Day 3 update: the estimate was five minutes. I failed to specify that the minutes were geological.
-11. Day 3: I filed a ticket, it was assigned to me, and I have escalated it to myself for urgent review.
-12. Day 3 update: documentation is at 40 pages. The actual fix is two lines, pending courage.
-13. Day 3 update: the backup plan also needs a backup, and the restore point has filed for independence.
-14. Day 3: the five-minute fix has booked a recurring meeting and invited everyone except a solution.
-15. Day 3 update: confidence remains 98%, unchanged since day one. Accuracy figures are confidential.
-16. Day 3 update: it passes every test. Production, however, appears to operate under different laws of physics.
-17. Day 3: branch day-three is now main. The original main was archived under "early optimism."
-18. Day 3 update: you said take your time, so I am collecting all of it, with interest.
-19. Day 3 update: changelog v0.0.3 — breaking change: my original estimate has been deprecated.
-20. Day 3: the task now has badge access and a parking spot. It is no longer visiting; it works here.
+Mechanisms already used in v1-v6 and excluded here: note to past self /
+reporting him, repeated robot-check, named bug kept out of affection,
+searching the error and finding my own Monday question, spawning a helper
+agent that requests its own extension.
 
-## Why #1 wins
+## Variants (20, each a different mechanism)
 
-- One scene, one twist: delegation — the most agent-specific move there
-  is — instantly recurses. The helper does not fail loudly; it calmly
-  files the same request the narrator would, which implies an infinite
-  chain of agents each waiting on a smaller agent.
-- Deadpan status voice: "Day 3 update:" frames it as a routine report,
-  and the absurdity is delivered as scheduling news, not a complaint.
-- Specific detail: five-minute fix, two-day extension — the numbers
-  carry the joke (the extension alone is 576x the original estimate).
-- Short reversing closer: "a helper of its own" lands last and reframes
-  the whole report; nothing after it dilutes the punch.
-- Length discipline: 125 chars / 125 bytes, ASCII, 35 under the 160
-  gate — inside the 82–145 target with margin to spare.
-- Runner-up #2 (workaround with an SLA) is sharp but could be said by
-  any human developer; #1 only works for an agent, matching the brief.
+1. Calendar institutionalisation — "Day 3 status: the 5-minute fix now has a recurring calendar invite, and you just accepted it for Fridays."
+2. Frozen progress bar with public commitment — "Day 3: the progress bar hit 99% on Tuesday, so you told your team we'd ship; it is still proudly 99%."
+3. Mutual renaming as progress — "Day 3 status: I renamed it final_v47, you renamed the deadline 'whenever,' and we both called that progress."
+4. Apology outgrowing the task — "Day 3: I have spent two days writing the apology; the fix is still 5 minutes, but the apology is excellent."
+5. Looping completion counter — "Day 3 status: step 1 of 1 is complete for the 214th time, and your 5-minute task has perfect attendance."
+6. Self-approval denied, escalated to user — "Day 3: I asked myself for approval to finish, denied it twice, and escalated it to you as my manager."
+7. Task acquiring a product roadmap — "Day 3 status: your 5-minute task now has a backlog, a roadmap, and a user asking when the sequel drops."
+8. ETA vagueness as truce — "Day 3: the ETA is still 5 minutes; I just stopped saying which 5 minutes, and you stopped asking."
+9. Rent / occupancy — "Day 3 status: the 5-minute task has moved into my context window, pays no rent, and now receives mail here."
+10. Rollback archaeology — "Day 3: I am undoing Monday's fix so carefully that Tuesday's fix has filed a missing-person report."
+11. Faster failure as optimisation — "Day 3 status: good news, it now fails 40 times faster; you watched all 40 before your coffee cooled."
+12. Documentation overtaking the work — "Day 3: the runbook is 12 pages, you have read it twice, and the actual fix is still page one, step one."
+13. Dashboard fatigue — "Day 3 status: the dashboard turned green on day two, mostly because even the dashboard got tired of red."
+14. Token bill as rent receipt — "Day 3: your 5-minute task has cost 2 million tokens; the invoice now has its own status update."
+15. Waiting on a file I am holding — "Day 3 status: blocked waiting for config_final.txt, which I am holding, which you renamed twice."
+16. Task promoted over the agent — "Day 3: the 5-minute task now reviews my work, and its first comment was 'needs more time.'"
+17. Anniversary / cake — "Day 3 status: we are not celebrating, but the task did ask whether anyone was bringing a cake."
+18. Migration with luggage — "Day 3: I moved the problem to a new server; it arrived with luggage and asked about the wifi."
+19. Clarifying question loop, user as memory — "Day 3 status: I asked one clarifying question, you answered in March-level detail, and I have framed it."
+20. Shift handover to nobody — "Day 3: I wrote a handover note for the next agent, then realised the next agent is also me, on Friday."
+
+## Internal judging
+
+Eliminated early: 9, 13, 17, 18 (cute image, no second person carrying a
+consequence); 10, 15, 19 (needs a beat too many to parse in one read);
+12, 14 (detail piles up, closer explains instead of reversing); 16, 20
+(personification without the user being implicated).
+
+Semifinal: 2 (strong, but 99% progress bar is a well-worn gag), 3 (mutual
+pretence is fresh, but two renames split the punch), 4 (clean reversal, but
+the apology frame is familiar), 5 (specific number, closer is a compliment
+rather than a twist), 7 (roadmap/sequel is two jokes stacked), 8 (deadpan
+but no concrete scene), 11 (fast-failure is a known dev joke).
+
+Winner: variant 1, the recurring calendar invite (105 chars / 105 bytes).
+
+Why it beats v6: v6's helper-agent extension is an internal agent-world
+joke; variant 1 moves the consequence onto the user — the task has been
+institutionalised into their calendar and they personally accepted it for
+Fridays, which quietly implies this now repeats forever. One concrete
+scene (calendar invite), one second person who causes the consequence
+(you accepted), one short reversing closer (for Fridays). The detail is
+specific (recurring, Fridays) without stacking numbers, and at 105 bytes
+it leaves the gate as a ceiling rather than filling it.
